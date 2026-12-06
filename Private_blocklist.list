@@ -3,8 +3,6 @@ DOMAIN-SUFFIX,ad.caiyunapp.com
 DOMAIN-SUFFIX,pangle.io
 DOMAIN-SUFFIX,adx.mosspf.com
 DOMAIN-SUFFIX,weatheroffer.com
-# 如果后续发现仍有穿山甲广告漏网，可以补充以下规则
-DOMAIN-KEYWORD,pangle
 # === 彩云天气去广告规则 结束 ===
 #当贝#
 DOMAIN-SUFFIX,fota.dangbei.net
@@ -13,7 +11,6 @@ DOMAIN-SUFFIX,upgrade.dangbei.com
 DOMAIN-SUFFIX,getui.com
 # 聚合广告平台与 SDK
 DOMAIN-SUFFIX,mossru.com
-DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,kuaishouzt.com
 DOMAIN-SUFFIX,miaozhen.com

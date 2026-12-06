@@ -13,8 +13,6 @@ detectportal.firefox.com
 +.stun.*.*.*
 +.stun.*.*.*.*
 +.stun.*.*.*.*.*
-stun.*.*
-stun.*.*.*
 
 # NTP 国际时间同步
 time-ios.apple.com
@@ -28,6 +26,3 @@ ntp.*.com
 +.srv.nintendo.net
 +.stun.playstation.net
 xbox.*.microsoft.com
-
-# Google STUN 探测
-stun.l.google.com

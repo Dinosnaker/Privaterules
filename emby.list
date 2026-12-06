@@ -1,5 +1,3 @@
-# Telegram proxy route
-IP-CIDR,5.28.192.0/18
 # WeChat ip
 #IP-CIDR,43.160.156.0/18
 DOMAIN-SUFFIX,as174.de
@@ -15,8 +13,7 @@ DOMAIN-SUFFIX,xxlb.net
 DST-PORT,8096
 ##  yfsp
 DOMAIN-SUFFIX,yfsp.tv
-DOMAIN-SUFFIX,vip
-DOMAIN-SUFFIX,cqcsy.ifvod
+DOMAIN-KEYWORD,cqcsy
 DOMAIN-SUFFIX,country.is
 DOMAIN-SUFFIX,dudupro.com
-DOMAIN-SUFFIX,tripdata.ap
+DOMAIN-KEYWORD,tripdata

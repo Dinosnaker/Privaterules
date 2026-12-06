@@ -2,7 +2,6 @@
 DOMAIN-SUFFIX,airport-pickups-london.com
 DOMAIN-SUFFIX,ardingly.com
 DOMAIN-SUFFIX,armycadets.com
-DOMAIN-SUFFIX,badmintonschool.co.uk
 DOMAIN-SUFFIX,britishboarding.com
 DOMAIN-SUFFIX,cranleigh.org
 DOMAIN-SUFFIX,dauntseys.org
@@ -17,8 +16,8 @@ DOMAIN-SUFFIX,fireflycloud.net
 DOMAIN-SUFFIX,fireflycdn.net
 DOMAIN-SUFFIX,go4schools.com
 DOMAIN-SUFFIX,headington.org
-DOMAIN-SUFFIX,headingtonschool.com/
-DOMAIN-SUFFIX,Hellosign.com
+DOMAIN-SUFFIX,headingtonschool.com
+DOMAIN-SUFFIX,hellosign.com
 DOMAIN-SUFFIX,i-gtm.com
 DOMAIN-SUFFIX,isams.cloud
 DOMAIN-SUFFIX,isamshosting.cloud
@@ -35,7 +34,6 @@ DOMAIN-SUFFIX,qetrainingacademy.org
 DOMAIN-SUFFIX,rugbypost.online
 DOMAIN-SUFFIX,rugbyschool.net
 DOMAIN-SUFFIX,myfuturechoice.com
-DOMAIN-SUFFIX,headington.org
 DOMAIN-SUFFIX,police.uk
 DOMAIN-SUFFIX,reach.cloud
 DOMAIN-SUFFIX,schoolbase.online
@@ -44,13 +42,12 @@ DOMAIN-SUFFIX,schoolvaccination.uk
 DOMAIN-SUFFIX,socscms.com
 DOMAIN-SUFFIX,streamyard.com
 DOMAIN-SUFFIX,stedwardsoxford.org
-DOMAIN-SUFFIX,ticketsource.co.uk
 DOMAIN-SUFFIX,ticketsource.com
 DOMAIN-SUFFIX,unifrog.org
 DOMAIN-SUFFIX,xero.com
 DOMAIN-SUFFIX,ytmp3.audio
 DOMAIN-KEYWORD,bbc
-GEOIP,uk
+GEOIP,uk,no-resolve
 DOMAIN-SUFFIX,ac.uk
 DOMAIN-SUFFIX,co.uk
 DOMAIN-SUFFIX,org.uk

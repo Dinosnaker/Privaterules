@@ -4,4 +4,4 @@ DOMAIN-SUFFIX,cnspeedtest.cn
 DOMAIN-SUFFIX,global-mail.cn
 # DOMAIN-SUFFIX,inftab.com
 # DOMAIN-SUFFIX,infinitynewtab.com
-IP-CIDR,117.72.225.3/32
+IP-CIDR,117.72.225.3/32,no-resolve

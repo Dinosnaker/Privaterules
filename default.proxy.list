@@ -14,7 +14,7 @@ DOMAIN-SUFFIX,gitflic.ru
 DOMAIN-SUFFIX,ground.news
 DOMAIN-SUFFIX,haendler.it
 DOMAIN-SUFFIX,inftab.com
-DOMAIN-SUFFIX,ithub.directory
+DOMAIN-SUFFIX,github.directory
 DOMAIN-SUFFIX,hostloc.com
 DOMAIN-SUFFIX,hupu.us
 DOMAIN-SUFFIX,hysteria.network
@@ -53,11 +53,11 @@ DOMAIN-SUFFIX,wordreference.net
 DOMAIN-SUFFIX,xttyun-2.men
 DOMAIN-SUFFIX,xn--9kqz23b19z.com
 DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoomgov.com
 DOMAIN-KEYWORD,cnn
 DOMAIN-KEYWORD,economist
 DOMAIN-KEYWORD,fongo
 DOMAIN-KEYWORD,grammarly
-DOMAIN-KEYWORD,liangxin
-DOMAIN-KEYWORD,zoom
-IP-CIDR,31.13.64.0/18
-IP-CIDR,108.160.160.0/20
+IP-CIDR,31.13.64.0/18,no-resolve
+IP-CIDR,108.160.160.0/20,no-resolve
