@@ -1,0 +1,11 @@
+DOMAIN-SUFFIX,voice.google.com
+DOMAIN-SUFFIX,voice.googleapis.com
+DOMAIN-SUFFIX,telephony.goog
+DOMAIN-SUFFIX,stun.l.google.com
+DOMAIN-SUFFIX,stun1.l.google.com
+DOMAIN-SUFFIX,stun2.l.google.com
+DOMAIN-SUFFIX,stun3.l.google.com
+DOMAIN-SUFFIX,stun4.l.google.com
+DST-PORT,19302-19309
+IP-CIDR,216.239.36.145/32,no-resolve
+IP-CIDR,74.125.0.0/16,no-resolve
